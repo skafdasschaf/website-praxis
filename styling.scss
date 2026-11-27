@@ -1,6 +1,8 @@
 /*-- scss:defaults --*/
 $primary: rgb(226, 161, 35);
 $navbar-hl: $primary;
+$footer-bg: $primary;
+$footer-fg: white;
 
 /*-- scss:rules --*/
 
@@ -91,4 +93,9 @@ $navbar-hl: $primary;
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+}
+
+// footer
+.nav-footer {
+  font-family: "Cantora One";
 }

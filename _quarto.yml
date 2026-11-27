@@ -16,6 +16,19 @@ website:
     - contact.qmd
     background: white
     foreground: black
+  page-footer: 
+    left: "Praxis für Psychotherapie Mag. Esser-Skala"
+    center: "Otto-Nußbaumer-Straße 6/21 · 5020 Salzburg"
+    right: 
+      - icon: envelope
+        href: mailto:praxis@esser-skala.at
+        aria-label: Email
+      - icon: telephone
+        href: tel:+4369911307176
+        aria-label: Phone
+      - icon: facebook
+        href: https://facebook.com/praxis.mag.esser.skala
+
 format:
   html:
     theme:

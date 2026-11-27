@@ -1,0 +1,94 @@
+/*-- scss:defaults --*/
+$primary: rgb(226, 161, 35);
+$navbar-hl: $primary;
+
+/*-- scss:rules --*/
+
+.imprint dt {
+    font-weight: 400;
+    font-style: italic;
+}
+
+.quarto-title-banner {
+    min-height: 40vh;
+    display: flex;
+    background-size: cover;
+    background-position: center;
+}
+
+.quarto-title-banner .title {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: white;
+    text-shadow: rgba(0, 0, 0, 0.5) 1px 1px 4px;
+}
+
+.quarto-title-banner .subtitle {
+    font-size: 1.5rem;
+    font-style: italic;
+    font-weight: 400;
+    margin-top: 0.75rem;
+    color: white;
+    text-shadow: rgba(0, 0, 0, 0.5) 1px 1px 4px;
+}
+
+/* line break only inside title banner */
+.banner-br {
+  display: none;
+}
+
+.quarto-title-banner .banner-br {
+  display: inline;
+}
+
+
+// Navbar
+
+.navbar {
+  font-family: 'Cantora One';
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.navbar-brand-logo {
+    flex-shrink: 0;
+    margin-right: 10px;
+  }
+
+.navbar-logo {
+  max-height: 50px;
+  width: auto;
+}
+
+
+// formatting
+
+.blockquote {
+  color: black;
+  font-style: italic;
+  border-left-color: $primary;
+}
+
+.notice-highlight {
+  margin: 2em 0;
+  padding: 1em;
+  background-color: $primary;
+  border-radius: $border-radius;
+  box-shadow: 0 5px 5px rgba($primary, 0.25);
+  color: #fff;
+}
+
+.notice-highlight p {
+  margin-bottom: 0;
+}
+
+// images of the praxis - no separate thumbnail image required
+.crop-4-3 {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}

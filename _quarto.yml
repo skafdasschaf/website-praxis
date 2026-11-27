@@ -1,0 +1,27 @@
+project:
+  type: website
+  preview: 
+    port: 4444
+
+website:
+  title: "Praxis für Psychotherapie Mag. Esser-Skala"
+  navbar:
+    search: false
+    left:
+    - about.qmd
+    - psychotherapie.qmd
+    - paartherapie.qmd
+    - meine-praxis.qmd
+    - angebote.qmd
+    - contact.qmd
+    background: white
+    foreground: black
+format:
+  html:
+    theme:
+      - flatly
+      - brand
+      - styling.scss
+    toc: false
+    favicon: images/favicon.png
+    

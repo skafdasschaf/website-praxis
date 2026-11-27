@@ -1,0 +1,32 @@
+meta:
+  name:
+    full: Praxis für Psychotherapie Mag. Esser-Skala
+    short: PPES
+  link:
+    home: https://praxis.esser-skala.at
+  description: Psychotherapeutin (Psychodrama) in Fachausbildung unter Lehrsupervision
+  founded: 2024
+
+logo:
+  small: images/logo.jpg
+  medium: images/logo.jpg
+
+color:
+  primary: rgb(226, 161, 35)
+
+typography:
+  fonts:
+    - family: Libre Baskerville
+      source: bunny
+      weight: [400, 700]
+      style: [normal, italic]
+    - family: Cantora One
+      source: bunny
+      weight: [400, 700]
+  base:
+    family: Libre Baskerville
+    size: 1.2rem
+  headings:
+    family: Cantora One
+  link:
+    color: rgb(226, 161, 35)

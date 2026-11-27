@@ -1,0 +1,45 @@
+---
+title: "Kontakt & Datenschutzerklärung"
+title-block-banner: images/header/kontakt.jpg
+---
+
+## Impressum
+
+**Praxis Mag. Esser-Skala**<br/>
+Psychotherapeutin (Psychodrama) in Ausbildung unter Supervision<br/>
+Otto-Nußbaumer-Straße 6/21<br/>
+5023 Koppl<br/>
+5020 Salzburg<br/>
+{{< fa phone >}} +43 699 11307176<br/>
+{{< fa envelope >}} [praxis@esser-skala.at](mailto:praxis@esser-skala.at)<br/>
+{{< fa globe >}} <https://praxis.esser-skala.at>
+
+::: {.imprint}
+
+Medieninhaberin
+: Mag.a Astrid Esser-Skala
+
+Unternehmensgegenstand
+: Psychotherapie
+
+Unternehmenssitz
+: Otto-Nußbaumer-Straße 6/21, 5020 Salzburg
+
+Schriftarten
+: [Libre Baskerville](https://github.com/impallari/Libre-Baskerville) (Text) und [Cantora One](https://fonts.bunny.net/family/cantora-one) (Überschriften)
+
+Bildnachweis
+: Alle Fotos © Astrid Esser-Skala
+:::
+
+## Datenschutzerklärung
+
+Der Schutz Ihrer Daten ist uns ein besonderes Anliegen. Wir verarbeiten Ihre Daten daher ausschließlich auf Grundlage der gesetzlichen Bestimmungen (DSGVO, TKG). In diesen Datenschutzinformationen informieren wir Sie über die wichtigsten Aspekte der Datenverarbeitung im Rahmen unserer Website.
+
+Beim Besuch unserer Website wird Ihre IP-Adresse, Beginn und Ende der Sitzung für die Dauer dieser Sitzung erfasst. Dies ist aus technischen Gründen erforderlich und stellt damit ein berechtigtes Interesse i.S.v. Art 6 Abs 1 lit f DSGVO dar. Soweit im Folgenden nichts anderes geregelt wird, werden diese Daten von uns nicht weiterverarbeitet.
+
+Wenn Sie per E-Mail Kontakt mit uns aufnehmen, werden Ihre angegebenen Daten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen sechs Monate bei uns gespeichert. Dies ist ein berechtigtes Interesse i.S.d. DSGVO. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.
+
+Wir weisen darauf hin, dass diese Webseite keine Cookies und keine Dienste von Drittanbietern verwendet.
+
+Sie erreichen uns unter folgenden Kontaktdaten: Mag.a Astrid Esser-Skala, Wolfgangseestraße 31g, 5023 Koppl, Österreich; Tel. +43 699 11307176; E-Mail [praxis@esser-skala.at](mailto:praxis@esser-skala.at).

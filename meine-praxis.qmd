@@ -1,0 +1,40 @@
+---
+title: Meine Praxis
+title-block-banner: images/header/meine_praxis.jpg
+lightbox: true
+---
+
+### Adresse
+
+Otto-Nußbaumer-Straße 6/21<br/>
+5020 Salzburg
+
+::: {layout-ncol=3}
+![](images/praxis-1.jpg){group="praxis" .crop-4-3}
+
+![](images/praxis-2.jpg){group="praxis" .crop-4-3}
+
+![](images/praxis-3.jpg){group="praxis" .crop-4-3}
+:::
+
+Öffentliche Parkplätze sind in der Umgebung kostenfrei vorhanden (Kurzparkzone). **Die Parkplätze am Haus dürfen nicht benutzt werden.**
+
+Öffentlich ist die Praxis an Bahn (Hauptbahnhof Salzburg, 10 min zu Fuß) und Bus (Linie 3, August-Gruber-Straße) angebunden.
+
+<iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2679.1018596270087!2d13.041388376837634!3d47.81824357333806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47769a9cca874741%3A0xa9880496ef73dbd2!2sOtto-Nu%C3%9Fbaumer-Stra%C3%9Fe%206%2C%205020%20Salzburg!5e0!3m2!1sde!2sat!4v1731572741730!5m2!1sde!2sat" 
+  width="100%"
+  height="400" 
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+
+### Termine
+
+Termine nur nach Vereinbarung:
+
+- telefonisch unter +43 699 11307176 (Sie können mir gerne eine Nachricht hinterlassen – ich rufe Sie verlässlich zurück)
+- per E-Mail: [praxis@esser-skala.at](mailto:praxis@esser-skala.at)

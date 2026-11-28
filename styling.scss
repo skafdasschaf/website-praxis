@@ -50,13 +50,16 @@ $footer-fg: white;
 }
 
 .navbar-brand {
-  font-size: 1.4rem;
+  font-size: 1rem;
   font-weight: 700;
   line-height: 1.2;
+  text-overflow: clip;
+  overflow: visible;
 }
 
 .navbar-brand-container {
   align-items: center;
+  min-width: 250px;
 }
 
 .navbar-brand-logo {

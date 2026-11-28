@@ -1,5 +1,5 @@
 ---
-title: "Kontakt & Datenschutzerklärung"
+title: "Kontakt & Datenschutz&shy;erklärung"
 title-block-banner: images/header/kontakt.jpg
 ---
 
@@ -42,4 +42,4 @@ Wenn Sie per E-Mail Kontakt mit uns aufnehmen, werden Ihre angegebenen Daten zwe
 
 Wir weisen darauf hin, dass diese Webseite keine Cookies und keine Dienste von Drittanbietern verwendet.
 
-Sie erreichen uns unter folgenden Kontaktdaten: Mag.a Astrid Esser-Skala, Wolfgangseestraße 31g, 5023 Koppl, Österreich; Tel. +43 699 11307176; E-Mail [praxis@esser-skala.at](mailto:praxis@esser-skala.at).
+Sie erreichen uns unter folgenden Kontaktdaten: Mag.a Astrid Esser-Skala, Otto-Nußbaumer-Straße 6/21, 5020 Salzburg, Österreich; Tel. +43 699 11307176; E-Mail [praxis@esser-skala.at](mailto:praxis@esser-skala.at).

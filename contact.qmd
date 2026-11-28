@@ -8,7 +8,6 @@ title-block-banner: images/header/kontakt.jpg
 **Praxis Mag. Esser-Skala**<br/>
 Psychotherapeutin (Psychodrama) in Fachausbildung unter Lehrsupervision<br/>
 Otto-Nußbaumer-Straße 6/21<br/>
-5023 Koppl<br/>
 5020 Salzburg<br/>
 {{< fa phone >}} +43 699 11307176<br/>
 {{< fa envelope >}} [praxis@esser-skala.at](mailto:praxis@esser-skala.at)<br/>

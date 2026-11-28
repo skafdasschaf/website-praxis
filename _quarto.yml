@@ -6,6 +6,7 @@ project:
 website:
   title: "Praxis für Psychotherapie Mag. Esser-Skala"
   navbar:
+    title: "Praxis für Psychotherapie<br/>Mag. Esser-Skala"
     search: false
     left:
     - about.qmd
